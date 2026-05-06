@@ -1,0 +1,10 @@
+import turtle
+turtle.Screen().bgcolor("white")
+turtle.Screen().setup(1000,500)
+board=turtle.Turtle()
+size=0
+while True:
+    for i in range(4):
+        board.forward(size)
+        size=size+2
+        board.right(90)
